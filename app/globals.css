@@ -49,71 +49,86 @@
 
 :root {
   --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
+  /* Fond Espace Profond (Deep Space) */
+  --background: oklch(0.12 0.03 260);
+  --foreground: oklch(0.98 0 0);
+  
+  /* Cartes semi-transparentes ou sombres */
+  --card: oklch(0.15 0.04 260);
+  --card-foreground: oklch(0.98 0 0);
+  --popover: oklch(0.15 0.04 260);
+  --popover-foreground: oklch(0.98 0 0);
+  
+  /* Accents Galaxie (Rose/Violet Nébuleuse) */
+  --primary: oklch(0.65 0.25 320);
+  --primary-foreground: oklch(0.98 0 0);
+  
+  /* Accents Secondaires (Bleu Cyan) */
+  --secondary: oklch(0.55 0.20 240);
+  --secondary-foreground: oklch(0.98 0 0);
+  
+  --muted: oklch(0.20 0.04 260);
+  --muted-foreground: oklch(0.70 0 0);
+  
+  --accent: oklch(0.25 0.08 280);
+  --accent-foreground: oklch(0.98 0 0);
+  
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  
+  --border: oklch(0.25 0.05 260);
+  --input: oklch(0.25 0.05 260);
+  --ring: oklch(0.65 0.25 320);
+  
+  /* Charts ajustés pour le thème sombre */
+  --chart-1: oklch(0.65 0.25 320); /* Rose */
+  --chart-2: oklch(0.60 0.20 240); /* Bleu */
+  --chart-3: oklch(0.70 0.20 180); /* Cyan */
+  --chart-4: oklch(0.75 0.20 60);  /* Orange/Gold (étoiles) */
+  --chart-5: oklch(0.70 0.20 300); /* Violet */
+  
+  --sidebar: oklch(0.15 0.04 260);
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.65 0.25 320);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.25 0.08 280);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.25 0.05 260);
+  --sidebar-ring: oklch(0.65 0.25 320);
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  /* Le thème par défaut est déjà sombre, on garde la cohérence */
+  --background: oklch(0.12 0.03 260);
+  --foreground: oklch(0.98 0 0);
+  --card: oklch(0.15 0.04 260);
+  --card-foreground: oklch(0.98 0 0);
+  --popover: oklch(0.15 0.04 260);
+  --popover-foreground: oklch(0.98 0 0);
+  --primary: oklch(0.65 0.25 320);
+  --primary-foreground: oklch(0.98 0 0);
+  --secondary: oklch(0.55 0.20 240);
+  --secondary-foreground: oklch(0.98 0 0);
+  --muted: oklch(0.20 0.04 260);
+  --muted-foreground: oklch(0.70 0 0);
+  --accent: oklch(0.25 0.08 280);
+  --accent-foreground: oklch(0.98 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.25 0.05 260);
+  --input: oklch(0.25 0.05 260);
+  --ring: oklch(0.65 0.25 320);
+  --chart-1: oklch(0.65 0.25 320);
+  --chart-2: oklch(0.60 0.20 240);
+  --chart-3: oklch(0.70 0.20 180);
+  --chart-4: oklch(0.75 0.20 60);
+  --chart-5: oklch(0.70 0.20 300);
+  --sidebar: oklch(0.15 0.04 260);
+  --sidebar-foreground: oklch(0.98 0 0);
+  --sidebar-primary: oklch(0.65 0.25 320);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.25 0.08 280);
+  --sidebar-accent-foreground: oklch(0.98 0 0);
+  --sidebar-border: oklch(0.25 0.05 260);
+  --sidebar-ring: oklch(0.65 0.25 320);
 }
 
 @layer base {
@@ -122,5 +137,41 @@
   }
   body {
     @apply bg-background text-foreground;
+    /* Effet Trou Noir : Fond très sombre avec lueurs périphériques */
+    background-color: #000000;
+    background-image: 
+      radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 1) 70%),
+      radial-gradient(circle at 20% 30%, rgba(76, 29, 149, 0.15) 0%, transparent 50%), /* Violet très sombre */
+      radial-gradient(circle at 80% 20%, rgba(131, 24, 67, 0.15) 0%, transparent 50%),  /* Rose très sombre */
+      radial-gradient(circle at 50% 80%, rgba(8, 51, 68, 0.1) 0%, transparent 60%);    /* Cyan très sombre */
+    background-attachment: fixed;
   }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 0 5px rgba(236, 72, 153, 0.5), 0 0 10px rgba(139, 92, 246, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(236, 72, 153, 0.8), 0 0 30px rgba(139, 92, 246, 0.5); }
+  100% { box-shadow: 0 0 5px rgba(236, 72, 153, 0.5), 0 0 10px rgba(139, 92, 246, 0.3); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+.animate-glow {
+  animation: glowPulse 2s infinite ease-in-out;
+}
+
+.fade-exit {
+  animation: fadeOut 1s ease-in-out forwards;
 }
